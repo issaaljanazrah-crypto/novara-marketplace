@@ -22,7 +22,7 @@
 </div>
 <footer class="footer"><div class="shell"><div class="logo">NOVA<span>RA</span></div><p>Global Marketplace · V3 Prototype<br>نسخة تجريبية محلية. لا دفع حقيقي ولا تسجيل دخول أو شحن.</p><small>© 2026 NOVARA Concept</small></div></footer><button class="cart" onclick="showCart()">🛒 السلة <b id="cartNum">0</b></button>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./supabase-config.js"></script>
+<script src="./supabase-config.js?v=3"></script>
 <script>
 const seed=[{id:1,name:'حقيبة يومية',category:'الأزياء',price:24.90,cost:12,icon:'👜',description:'حقيبة عملية للاستخدام اليومي.',supplier:'NOVARA Demo',status:'approved'},{id:2,name:'سماعات لاسلكية',category:'الإلكترونيات',price:18.50,cost:9,icon:'🎧',description:'إكسسوار صوتي صغير.',supplier:'NOVARA Demo',status:'approved'},{id:3,name:'مصباح مكتب',category:'المنزل',price:32,cost:16,icon:'💡',description:'تصميم بسيط لمساحة العمل.',supplier:'NOVARA Demo',status:'approved'},{id:4,name:'قارورة رياضية',category:'الإكسسوارات',price:14,cost:6,icon:'🥤',description:'قارورة قابلة لإعادة الاستخدام.',supplier:'NOVARA Demo',status:'approved'}];
 let products=seed.map(p=>({...p}));let suppliers=[];let cart=[];let category='الكل';
